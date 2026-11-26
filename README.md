@@ -5,7 +5,7 @@ A Vite+ template for [Effect](https://effect.website) with the Effect language s
 ## Create a project
 
 ```bash
-vp create github:sdn90/create-effect-app
+vp create github:sdn90/create-effect-app -- my-app
 ```
 
 ## Development
